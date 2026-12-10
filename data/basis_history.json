@@ -594,13 +594,13 @@
  },
  {
   "data": "11/11/2026",
-  "cbot_cents": 1273.5,
-  "cambio": 5.6925,
+  "cbot_cents": 1275.75,
+  "cambio": 5.6774,
   "premio_cents": 160.0,
   "premio_mes": "Novembro/26",
   "contrato": "jan/27",
-  "paridade": 179.9,
+  "paridade": 179.71,
   "indicador": 160.41,
-  "basis": -19.49
+  "basis": -19.3
  }
 ]

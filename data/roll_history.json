@@ -1197,5 +1197,16 @@
    "ZW=F": "ZWH27.CBT",
    "BZ=F": "BZH27.NYM"
   }
+ },
+ {
+  "data": "2026-12-12",
+  "contratos": {
+   "ZS=F": "ZS.CBT",
+   "ZC=F": "ZC.CBT",
+   "ZM=F": "ZM.CBT",
+   "ZL=F": "ZL.CBT",
+   "ZW=F": "ZW.CBT",
+   "BZ=F": "BZ.NYM"
+  }
  }
 ]

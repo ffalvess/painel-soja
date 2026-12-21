@@ -1300,12 +1300,12 @@
  {
   "data": "2026-12-21",
   "contratos": {
-   "ZS=F": "ZS.CBT",
-   "ZC=F": "ZC.CBT",
-   "ZM=F": "ZM.CBT",
-   "ZL=F": "ZL.CBT",
-   "ZW=F": "ZW.CBT",
-   "BZ=F": "BZ.NYM"
+   "ZS=F": "ZSH27.CBT",
+   "ZC=F": "ZCH27.CBT",
+   "ZM=F": "ZMH27.CBT",
+   "ZL=F": "ZLH27.CBT",
+   "ZW=F": "ZWH27.CBT",
+   "BZ=F": "BZH27.NYM"
   }
  }
 ]
